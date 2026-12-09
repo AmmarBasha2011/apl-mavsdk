@@ -1,20 +1,20 @@
 {
-  "name": "mavsdk",
-  "package": "mavsdk",
-  "version": "1.0.0",
-  "title": "مكتبة mavsdk — مكتبة mavsdk للغة APL للغة APL",
-  "description": "مكتبة mavsdk للغة APL. كلمات عربية للغة APL تلف حزمة mavsdk.",
-  "entry": "mavsdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mavsdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mavsdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mavsdk"
+ "name": "mavsdk",
+ "package": "mavsdk",
+ "version": "1.0.0",
+ "title": "مكتبة mavsdk للغة APL",
+ "description": "مكتبة mavsdk للغة APL. كلمات عربية للغة APL تلف حزمة mavsdk.",
+ "entry": "mavsdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mavsdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mavsdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mavsdk"
 }
