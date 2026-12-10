@@ -3,7 +3,7 @@
  "package": "mavsdk",
  "version": "1.0.0",
  "title": "مكتبة mavsdk للغة APL",
- "description": "مكتبة mavsdk للغة APL. كلمات عربية للغة APL تلف حزمة mavsdk.",
+ "description": "التحكم في الطائرات بدون طيّار بأسماء عربية: الاتصال ورسائل MAVLink.",
  "entry": "mavsdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
